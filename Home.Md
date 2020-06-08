@@ -1,29 +1,11 @@
-## Classic cryptography
+## Challenges
 
-* [Classic Ciphers](classic-ciphers)  
+Crypto documentation and how to solve the challenges can be found [here](Crypto.md)
 
-## Modern Cryptography
-
-### Basics
-* [About Encodings](about-encodings)
-* [Xor Basics](xor)
-* [Block Ciphers Basics](block-ciphers)
+## Development Documentation
 
 
-### Symmetric Encryption
-* [Known Plaintext and Key Reuse](known-plaintext-and-key-reuse) 
-* [Byte at a Time](byte-at-a-time)
-* [Block Reordering](block-reordering)
-* [IV Detection](iv-detection)
-* [Padding Oracle](padding-oracle)
 
-### Asymmetric Encryption
-
-### Hashing
-* [Weak Hashing](weak-hashing)
-* [Checksum Collision](checksum-collisions)
-
-### Others
-
-* [Insecure Random](weak-random)
-* [Key Disclosure](key-disclosure)
+- [Creating a new Challenge ](Creating-Challenges.md)
+- [Challenge Ideas](Challenge-Ideas.md)
+- [Workflows](Workflows.md)
